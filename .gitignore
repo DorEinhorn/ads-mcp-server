@@ -1,0 +1,8 @@
+.env
+google-ads.yaml
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+.DS_Store
