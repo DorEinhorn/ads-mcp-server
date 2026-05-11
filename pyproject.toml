@@ -5,11 +5,10 @@ build-backend = "hatchling.build"
 [project]
 name = "ads-mcp"
 version = "0.1.0"
-description = "MCP server for Facebook Ads and Google Ads"
+description = "MCP server for Google Ads"
 requires-python = ">=3.10"
 dependencies = [
     "mcp>=1.27.0",
-    "facebook-business>=25.0.0",
     "google-ads>=25.0.0",
     "python-dotenv>=1.0.0",
     "tenacity>=9.0.0",
