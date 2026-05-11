@@ -9,33 +9,6 @@ logging.basicConfig(
 
 from mcp.server.fastmcp import FastMCP
 
-from ads_mcp.facebook.reporting import (
-    fb_list_accounts,
-    fb_list_campaigns,
-    fb_list_adsets,
-    fb_list_ads,
-    fb_get_campaign_insights,
-    fb_get_adset_insights,
-    fb_get_ad_insights,
-)
-from ads_mcp.facebook.mutations import (
-    fb_create_campaign,
-    fb_update_campaign,
-    fb_pause_campaign,
-    fb_resume_campaign,
-    fb_create_adset,
-    fb_update_adset,
-    fb_pause_adset,
-    fb_resume_adset,
-    fb_create_ad,
-    fb_update_ad,
-    fb_pause_ad,
-    fb_resume_ad,
-)
-from ads_mcp.facebook.budget import (
-    fb_update_campaign_budget,
-    fb_update_adset_budget,
-)
 from ads_mcp.google.reporting import (
     google_list_campaigns,
     google_list_adgroups,
@@ -61,35 +34,6 @@ from ads_mcp.google.budget import (
 )
 
 mcp = FastMCP(name="ads-mcp")
-
-# Facebook — accounts + reporting
-mcp.tool()(fb_list_accounts)
-mcp.tool()(fb_list_campaigns)
-mcp.tool()(fb_list_adsets)
-mcp.tool()(fb_list_ads)
-mcp.tool()(fb_get_campaign_insights)
-mcp.tool()(fb_get_adset_insights)
-mcp.tool()(fb_get_ad_insights)
-
-# Facebook — create/edit
-mcp.tool()(fb_create_campaign)
-mcp.tool()(fb_update_campaign)
-mcp.tool()(fb_create_adset)
-mcp.tool()(fb_update_adset)
-mcp.tool()(fb_create_ad)
-mcp.tool()(fb_update_ad)
-
-# Facebook — pause/resume
-mcp.tool()(fb_pause_campaign)
-mcp.tool()(fb_resume_campaign)
-mcp.tool()(fb_pause_adset)
-mcp.tool()(fb_resume_adset)
-mcp.tool()(fb_pause_ad)
-mcp.tool()(fb_resume_ad)
-
-# Facebook — budget
-mcp.tool()(fb_update_campaign_budget)
-mcp.tool()(fb_update_adset_budget)
 
 # Google — reporting
 mcp.tool()(google_list_campaigns)
