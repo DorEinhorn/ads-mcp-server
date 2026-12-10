@@ -1,10 +1,9 @@
 """
-Vercel entry point — exposes the MCP server over Streamable HTTP.
+Entry point — exposes the MCP server over Streamable HTTP.
 
-DNS rebinding protection is disabled because Vercel's proxy sends
+DNS rebinding protection is disabled because reverse proxies send
 the deployment hostname as the Host header, which differs from 127.0.0.1.
-The ASGI app is picked up automatically by Vercel's Python runtime
-via the module-level `app` variable.
+The ASGI app is picked up via the module-level `app` variable.
 """
 import logging
 import sys
